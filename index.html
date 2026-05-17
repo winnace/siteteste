@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HERA ANTIGA | Velho Oeste Vivo</title>
+    <meta
+      name="description"
+      content="Site oficial do servidor REDM HERA ANTIGA. História viva, roleplay sério, economia dinâmica e eventos semanais."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+
+    <header class="topbar">
+      <a href="#inicio" class="brand">HERA ANTIGA</a>
+      <button class="menu-toggle" aria-label="Abrir menu" id="menuToggle">☰</button>
+      <nav id="mainNav">
+        <a href="#sobre">Sobre</a>
+        <a href="#features">Features</a>
+        <a href="#regras">Regras</a>
+        <a href="#entrar">Como Entrar</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow reveal delay-1">Servidor HERA ANTIGA RP</p>
+          <h1 class="reveal delay-2">Escreve a tua lenda no Velho Oeste.</h1>
+          <p class="subtitle reveal delay-3">
+            Uma experiência imersiva com economia realista, trabalhos exclusivos e histórias que mudam o rumo do mapa.
+          </p>
+          <div class="hero-actions reveal delay-4">
+            <a class="btn btn-primary" href="#entrar">Entrar no Servidor</a>
+            <a class="btn btn-ghost" href="#regras">Ver Regras</a>
+          </div>
+          <div class="server-chip reveal">
+            <span>Status:</span>
+            <strong>ONLINE</strong>
+            <span>•</span>
+            <span>74 jogadores</span>
+          </div>
+          <div class="hero-meta reveal delay-4">
+            <span>Whitelist ativa</span>
+            <span>Economia dinâmica</span>
+            <span>Eventos semanais</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="sobre">
+        <h2>O que torna o HERA ANTIGA diferente</h2>
+        <p>
+          Aqui o roleplay vem primeiro. Cada cidade tem identidade própria, cada profissão impacta a economia e cada conflito deixa consequências. Nada de correria sem sentido: no HERA ANTIGA, narrativa e comunidade são prioridade.
+        </p>
+      </section>
+
+      <section class="features section" id="features">
+        <h2>Features Principais</h2>
+        <div class="feature-grid">
+          <article class="card reveal">
+            <h3>Economia Viva</h3>
+            <p>Preços variam por região, recursos são limitados e o comércio entre jogadores é essencial.</p>
+          </article>
+          <article class="card reveal delay-1">
+            <h3>Jobs Exclusivos</h3>
+            <p>Caçador, xerife, médico, fazendeiro, mineiro e outros caminhos com progressão real.</p>
+          </article>
+          <article class="card reveal delay-2">
+            <h3>Eventos Semanais</h3>
+            <p>Assaltos a comboios, guerras de território, caça lendária e eventos narrativos da staff.</p>
+          </article>
+          <article class="card reveal delay-3">
+            <h3>Whitelist Organizada</h3>
+            <p>Entrada controlada para manter qualidade, respeito e compromisso com o roleplay.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="rules section" id="regras">
+        <h2>Regras Rápidas</h2>
+        <ul>
+          <li>Respeitar todos os jogadores e a staff.</li>
+          <li>Metagaming e Powergaming resultam em punição.</li>
+          <li>Valoriza a vida do teu personagem em qualquer situação.</li>
+          <li>RP tóxico, racismo e assédio não são tolerados.</li>
+        </ul>
+      </section>
+
+      <section class="join section" id="entrar">
+        <div class="join-banner reveal">
+          <img src="Hera_Antiga.png" alt="Placa de entrada Hera Antiga" />
+        </div>
+        <h2>Como Entrar</h2>
+        <ol>
+          <li>Entra no Discord oficial.</li>
+          <li>Lê e aceita as regras do servidor.</li>
+          <li>Faz candidatura de whitelist.</li>
+          <li>Após aprovação, conecta via RedM com o IP abaixo.</li>
+        </ol>
+
+        <div class="join-box">
+          <p><strong>Discord:</strong> discord.gg/teu-servidor</p>
+          <p><strong>IP REDM:</strong> connect teu.ip.aqui:30120</p>
+          <button id="copyIp" class="btn btn-primary">Copiar IP</button>
+          <p id="copyFeedback" class="copy-feedback" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 HERA ANTIGA. Todos os direitos reservados.</p>
+      <p class="small">Feito para uma comunidade de roleplay séria.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
